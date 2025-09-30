@@ -31,3 +31,14 @@ def test_add_multiple_numbers_returns_sum():
 # Task 3: Allow the add method to handle new lines between numbers (instead of commas). ("1\n2,3" should return 6)
 def test_add_numbers_with_newlines():
     assert add("1\n2,3") == 6
+    # Additional test case
+    assert add("4\n5\n6") == 15
+
+"""
+# Task 4: Support different delimiters:
+To change the delimiter, the beginning of the string will contain a separate line that looks like this: "//[delimiter]\n[numbers…]". 
+For example, "//;\n1;2" where the delimiter is ";" should return 3.
+"""
+def test_add_with_custom_delimiter():
+    assert add("//;\n1;2") == 3
+    assert add("//|\n10|20|30") == 60
