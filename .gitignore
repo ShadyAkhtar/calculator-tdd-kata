@@ -1,3 +1,13 @@
+# Virtualenvs
 .venv/
+venv/
+
+# Bytecode / cache
 __pycache__/
 .pytest_cache/
+*.pyc
+
+# Packaging
+*.egg-info/
+build/
+dist/
