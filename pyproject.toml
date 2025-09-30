@@ -1,0 +1,18 @@
+[project]
+name = "calculator-tdd"
+version = "0.1.0"
+description = "Calculator TDD Kata"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=8.4.2",
+    "pytest-cov>=7.0.0"
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "flake8>=7.3.0",
+    "isort>=6.0.1",
+    "mypy>=1.18.2"
+]
