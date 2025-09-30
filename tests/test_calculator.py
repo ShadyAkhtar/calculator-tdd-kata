@@ -27,3 +27,7 @@ def test_add_two_numbers_returns_sum():
 def test_add_multiple_numbers_returns_sum():
     assert add("1,2,3,4,5") == 15
     assert add("10,20,30") == 60
+
+# Task 3: Allow the add method to handle new lines between numbers (instead of commas). ("1\n2,3" should return 6)
+def test_add_numbers_with_newlines():
+    assert add("1\n2,3") == 6
