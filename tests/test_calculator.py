@@ -61,3 +61,7 @@ def test_add_raises_exception_for_negative_numbers():
 def test_numbers_greater_than_1000_are_ignored():
     assert add("2,1001") == 2
     assert add("1000,1") == 1001
+
+# Task 7: Delimiters can be of any length with the following format: “//[delimiter]\n” for example: “//[***]\n1***2***3” should return 6
+def test_custom_delimiter_of_any_length():
+    assert add("//[***]\n1***2***3") == 6
