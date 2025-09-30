@@ -79,7 +79,7 @@ python main.py
 pytest
 
 # Run tests with coverage
-pytest --cov=src
+pytest --cov=string_calculator
 
 # Run tests with verbose output
 pytest -v
@@ -117,3 +117,9 @@ uv cache clean
 # Reinstall dependencies
 uv pip install -r pyproject.toml --group dev
 ```
+
+---
+
+## Tasks
+
+For tasks refer to `Task.md`
