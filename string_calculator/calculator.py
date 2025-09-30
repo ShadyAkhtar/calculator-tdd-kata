@@ -13,4 +13,11 @@ def add(numbers: str) -> int:
         numbers = numbers.replace("\n", delimiter)
 
     nums_parts = numbers.split(delimiter)
-    return sum(int(n) for n in nums_parts)
+    nums = [int(n) for n in nums_parts]
+
+    negatives = [n for n in nums if n < 0]
+    if negatives:
+        raise ValueError(f"negative numbers not allowed: {','.join(map(str, negatives))}")
+
+    return sum(nums)
+
