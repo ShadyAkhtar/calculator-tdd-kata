@@ -55,3 +55,9 @@ def test_add_raises_exception_for_negative_numbers():
     with pytest.raises(ValueError) as excinfo2:
         add("1,-2,-3,4")
     assert str(excinfo2.value) == "negative numbers not allowed: -2,-3"
+
+# Task 6: Numbers bigger than 1000 should be ignored, so adding 2 + 1001 = 2
+
+def test_numbers_greater_than_1000_are_ignored():
+    assert add("2,1001") == 2
+    assert add("1000,1") == 1001
