@@ -1,2 +1,7 @@
 def add(numbers: str) -> int:
-    return 0 if numbers == "" else int(numbers)
+    if numbers == "":
+        return 0
+    if "," in numbers:
+        parts = numbers.split(",")
+        return int(parts[0]) + int(parts[1])
+    return int(numbers)
