@@ -19,5 +19,8 @@ def add(numbers: str) -> int:
     if negatives:
         raise ValueError(f"negative numbers not allowed: {','.join(map(str, negatives))}")
 
-    return sum(nums)
+    # Ignore numbers > 1000
+    nums = [n for n in nums if n <= 1000]
 
+    return sum(nums)
+    
